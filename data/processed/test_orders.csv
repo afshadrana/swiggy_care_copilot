@@ -1,0 +1,101 @@
+order_id,customer_id,order_date,order_hour,city,city_tier,cuisine_category,membership_level,payment_mode,weather,items_count,order_value_inr,delivery_distance_km,promised_eta_min,actual_delivery_min,restaurant_rating,customer_age,customer_tenure_days,orders_last_90d,avg_order_value_inr,refund_requested,is_high_value_order
+ORD001627,C0878,2026-03-16,22,Mumbai,Metro,Biryani,Silver,UPI,Clear,4,864,3.0,33,57,3.4,29.0,654,4,766,0,True
+ORD001259,C0788,2026-06-17,14,Jaipur,Tier-2,North Indian,Gold,UPI,Clear,4,276,6.5,44,55,4.1,21.0,633,21,337,0,False
+ORD003630,C0361,2026-02-27,23,Delhi,Metro,Fast Food,Gold,UPI,Clear,3,241,3.4,25,25,4.1,35.0,555,15,290,0,False
+ORD000902,C0754,2026-01-09,12,Chennai,Metro,South Indian,Gold,Card,Clear,3,161,4.7,41,43,3.9,49.0,737,12,261,0,False
+ORD002867,C0724,2026-01-15,23,Lucknow,Tier-2,Biryani,Silver,Card,Clear,3,250,1.7,31,43,4.6,56.0,636,7,322,0,False
+ORD003968,C0647,2026-04-06,20,Mumbai,Metro,Fast Food,Gold,UPI,Clear,3,288,4.9,40,61,4.1,55.0,673,14,223,0,False
+ORD001940,C0792,2026-02-27,20,Bengaluru,Metro,Biryani,Gold,UPI,Clear,1,443,1.0,22,33,3.5,23.0,692,13,310,0,False
+ORD002320,C0036,2026-03-20,19,Chennai,Metro,Biryani,Silver,UPI,Clear,2,213,2.5,34,48,2.5,41.0,573,9,185,0,False
+ORD001336,C0269,2026-03-03,18,Chennai,Metro,Biryani,Silver,Card,Clear,4,813,2.5,33,27,4.2,28.0,522,5,716,0,True
+ORD001889,C0318,2026-03-31,20,Hyderabad,Metro,Biryani,Gold,UPI,Clear,2,360,4.5,39,57,4.1,37.0,885,18,236,0,False
+ORD000770,C0624,2026-02-22,18,Jaipur,Tier-2,Fast Food,Silver,UPI,Clear,3,424,2.7,32,42,3.9,63.0,559,5,535,0,False
+ORD003225,C0839,2026-01-25,18,Hyderabad,Metro,Chinese,Gold,UPI,Clear,7,291,6.5,45,45,3.6,32.0,1100,12,364,0,False
+ORD001398,C1020,2026-05-06,23,Hyderabad,Metro,South Indian,Basic,UPI,Clear,3,304,6.8,50,50,3.7,26.0,62,3,393,0,False
+ORD003551,C1016,2026-03-04,14,Delhi,Metro,South Indian,Basic,UPI,Rain,6,344,2.9,28,53,4.2,23.0,84,2,255,0,False
+ORD000142,C0160,2026-04-03,22,Delhi,Metro,South Indian,Silver,Cash on Delivery,Clear,5,670,8.4,56,71,3.4,55.0,621,5,688,1,False
+ORD001809,C0484,2026-03-03,12,Mumbai,Metro,Chinese,Gold,UPI,Clear,1,224,1.9,31,47,3.7,38.0,693,16,253,0,False
+ORD003779,C1189,2026-03-07,19,Hyderabad,Metro,Desserts,Basic,UPI,Clear,2,323,2.3,28,40,3.9,20.0,73,2,317,0,False
+ORD000398,C0957,2026-02-14,21,Pune,Metro,North Indian,Gold,UPI,Clear,4,150,6.3,43,63,2.9,22.0,593,14,226,0,False
+ORD002399,C0531,2026-06-25,20,Bengaluru,Metro,North Indian,Gold,Wallet,Clear,2,382,1.9,27,47,4.6,58.0,668,17,287,0,False
+ORD001706,C0159,2026-06-18,19,Jaipur,Tier-2,Biryani,Silver,Card,Clear,3,323,2.8,30,39,4.9,41.0,498,8,351,0,False
+ORD000884,C0491,2026-01-06,12,Delhi,Metro,Fast Food,Gold,Cash on Delivery,Clear,4,251,5.5,41,54,3.6,26.0,835,18,234,1,False
+ORD003027,C0031,2026-05-06,22,Bengaluru,Metro,North Indian,Gold,Cash on Delivery,Clear,2,377,3.7,34,68,5.0,25.0,1196,13,269,0,False
+ORD000615,C0424,2026-01-23,17,Jaipur,Tier-2,South Indian,Basic,Wallet,Clear,2,288,5.4,40,56,3.4,55.0,69,1,352,1,False
+ORD003788,C0742,2026-05-04,22,Mumbai,Metro,South Indian,Gold,UPI,Clear,3,270,1.8,25,28,3.7,65.0,964,15,324,0,False
+ORD001818,C0208,2026-03-09,14,Bengaluru,Metro,Fast Food,Silver,UPI,Clear,3,789,6.4,39,37,4.7,62.0,629,5,726,1,True
+ORD003334,C0333,2026-04-02,18,Bengaluru,Metro,Fast Food,Gold,Cash on Delivery,Clear,5,335,13.5,75,81,4.5,45.0,551,17,281,0,False
+ORD002572,C1036,2026-02-10,19,Hyderabad,Metro,North Indian,Basic,Wallet,Clear,2,455,0.7,21,44,3.2,39.0,71,2,341,0,False
+ORD000001,C0304,2026-02-15,21,Bengaluru,Metro,Biryani,Gold,UPI,Clear,4,334,2.4,31,60,3.8,30.0,978,18,283,0,False
+ORD003028,C0371,2026-06-25,19,Indore,Tier-2,North Indian,Silver,UPI,Rain,2,449,4.8,40,73,4.1,39.0,1006,11,374,0,False
+ORD001352,C0318,2026-04-01,17,Hyderabad,Metro,Chinese,Gold,UPI,Clear,4,293,10.0,60,64,4.6,37.0,885,18,236,0,False
+ORD001919,C0806,2026-05-06,15,Mumbai,Metro,Desserts,Gold,UPI,Clear,2,410,3.5,36,43,4.0,61.0,505,15,300,0,False
+ORD003538,C0123,2026-04-12,12,Bengaluru,Metro,Fast Food,Gold,Cash on Delivery,Clear,5,287,2.2,33,36,3.5,41.0,791,18,271,0,False
+ORD003614,C0873,2026-01-01,22,Hyderabad,Metro,Biryani,Silver,UPI,Rain,2,492,3.7,32,48,4.6,22.0,690,6,593,0,False
+ORD002825,C0741,2026-02-10,11,Indore,Tier-2,Fast Food,Gold,UPI,Clear,6,512,2.7,30,45,3.7,32.0,492,16,262,0,False
+ORD000499,C0328,2026-04-04,11,Hyderabad,Metro,Biryani,Silver,UPI,Clear,1,1102,4.1,36,37,4.2,41.0,521,5,890,0,True
+ORD001457,C0982,2026-05-10,20,Hyderabad,Metro,South Indian,Gold,Card,Clear,5,517,4.0,39,63,4.2,49.0,962,15,378,0,False
+ORD002919,C0086,2026-04-28,21,Hyderabad,Metro,Biryani,Gold,Card,Clear,6,337,5.5,37,61,3.7,39.0,507,17,267,0,False
+ORD003202,C0037,2026-01-24,20,Bengaluru,Metro,North Indian,Basic,UPI,Clear,4,241,1.2,23,40,3.9,39.0,50,2,368,1,False
+ORD003782,C0353,2026-05-22,22,Bengaluru,Metro,North Indian,Silver,Card,Rain,4,868,3.0,32,52,3.3,39.0,585,7,814,0,True
+ORD001451,C0264,2026-03-14,19,Pune,Metro,Fast Food,Basic,UPI,Clear,1,281,5.3,43,75,4.5,38.0,83,3,354,0,False
+ORD003108,C0206,2026-01-29,15,Delhi,Metro,Desserts,Gold,UPI,Clear,3,346,6.6,44,47,3.7,61.0,514,13,296,0,False
+ORD001138,C0426,2026-05-11,11,Hyderabad,Metro,Fast Food,Silver,UPI,Clear,4,745,4.0,36,47,3.2,49.0,520,6,742,0,True
+ORD003922,C0652,2026-06-25,11,Lucknow,Tier-2,Biryani,Basic,Cash on Delivery,Rain,5,363,5.5,40,63,2.8,52.0,17,1,355,1,False
+ORD002835,C0711,2026-01-24,10,Mumbai,Metro,North Indian,Gold,Wallet,Clear,1,180,2.0,29,86,4.3,22.0,642,14,212,0,False
+ORD000251,C0753,2026-05-28,21,Mumbai,Metro,North Indian,Silver,Wallet,Clear,1,477,11.2,66,70,4.3,39.0,188,5,697,0,False
+ORD001606,C0310,2026-05-14,19,Jaipur,Tier-2,Chinese,Gold,Wallet,Rain,4,334,7.1,50,74,5.0,41.0,1082,15,274,0,False
+ORD002750,C0353,2026-05-15,13,Bengaluru,Metro,Chinese,Silver,UPI,Rain,4,962,2.9,30,50,3.5,39.0,585,7,814,1,True
+ORD001033,C0100,2026-05-23,20,Delhi,Metro,North Indian,Gold,UPI,Clear,4,117,4.3,37,43,4.0,44.0,447,17,156,0,False
+ORD000347,C0710,2026-02-15,11,Delhi,Metro,South Indian,Basic,UPI,Clear,3,376,6.2,43,40,4.2,41.0,67,2,343,0,False
+ORD001887,C0063,2026-05-18,22,Bengaluru,Metro,Biryani,Gold,Card,Clear,4,297,3.2,38,43,3.7,26.0,772,16,247,0,False
+ORD001258,C1186,2026-04-02,13,Hyderabad,Metro,South Indian,Basic,UPI,Clear,3,301,0.9,23,32,3.2,18.0,3,2,301,0,False
+ORD001082,C0582,2026-03-16,11,Chennai,Metro,North Indian,Silver,UPI,Clear,5,542,2.7,34,42,4.2,52.0,343,4,689,1,False
+ORD002258,C0398,2026-06-26,19,Mumbai,Metro,North Indian,Gold,UPI,Clear,5,249,3.7,40,55,4.0,21.0,525,12,259,0,False
+ORD001371,C1171,2026-06-09,23,Hyderabad,Metro,Biryani,Silver,Card,Clear,9,327,4.8,41,50,3.9,23.0,576,11,229,0,False
+ORD000094,C0555,2026-05-25,16,Chennai,Metro,North Indian,Gold,Card,Clear,2,262,1.7,30,42,4.2,18.0,672,17,255,1,False
+ORD001807,C0602,2026-02-27,12,Bengaluru,Metro,Biryani,Gold,UPI,Clear,3,360,3.0,38,44,3.6,41.0,850,12,244,0,False
+ORD001911,C0897,2026-03-20,20,Pune,Metro,North Indian,Gold,Cash on Delivery,Clear,6,391,3.3,33,54,3.7,43.0,496,20,333,0,False
+ORD002044,C0797,2026-06-19,17,Bengaluru,Metro,Chinese,Gold,UPI,Clear,2,289,1.1,28,32,4.5,49.0,1046,16,218,0,False
+ORD001722,C1157,2026-01-23,20,Bengaluru,Metro,Biryani,Gold,Cash on Delivery,Clear,7,469,9.9,58,77,3.7,64.0,611,15,292,0,False
+ORD000930,C0786,2026-06-08,12,Jaipur,Tier-2,Biryani,Gold,Wallet,Clear,1,258,3.0,30,40,3.9,47.0,673,16,271,0,False
+ORD002165,C0125,2026-06-13,20,Bengaluru,Metro,South Indian,Gold,Card,Clear,7,333,3.8,38,53,3.7,28.0,532,14,308,1,False
+ORD002159,C0982,2026-03-12,20,Hyderabad,Metro,Biryani,Gold,UPI,Rain,3,289,1.9,30,53,4.1,49.0,962,15,378,0,False
+ORD002155,C0943,2026-06-28,19,Lucknow,Tier-2,Biryani,Gold,UPI,Clear,4,409,3.3,37,52,4.5,33.0,595,16,232,0,False
+ORD002539,C0333,2026-03-12,22,Bengaluru,Metro,Biryani,Gold,Card,Clear,2,257,4.2,40,55,4.6,45.0,551,17,281,0,False
+ORD003148,C0328,2026-03-16,23,Hyderabad,Metro,Biryani,Silver,UPI,Clear,3,698,7.5,56,64,3.9,41.0,521,5,890,0,False
+ORD003639,C0456,2026-05-16,13,Chennai,Metro,North Indian,Silver,UPI,Clear,4,341,1.6,27,57,4.2,35.0,637,11,323,1,False
+ORD001421,C1045,2026-06-28,14,Indore,Tier-2,Biryani,Basic,UPI,Clear,3,912,3.1,29,43,3.5,36.0,318,3,859,0,True
+ORD000454,C0978,2026-02-15,13,Delhi,Metro,Desserts,Basic,Card,Rain,6,342,7.2,46,57,3.3,56.0,23,1,389,0,False
+ORD003463,C0063,2026-03-08,15,Bengaluru,Metro,North Indian,Gold,Wallet,Clear,3,207,3.4,34,29,4.0,26.0,772,16,247,0,False
+ORD000569,C0716,2026-03-21,15,Mumbai,Metro,North Indian,Gold,UPI,Clear,3,258,4.7,37,34,4.9,57.0,688,16,213,0,False
+ORD003780,C0201,2026-03-09,10,Delhi,Metro,Biryani,Gold,UPI,Clear,2,333,3.5,38,43,4.2,26.0,668,14,258,0,False
+ORD001788,C1115,2026-05-02,19,Bengaluru,Metro,Biryani,Gold,Card,Clear,3,254,4.4,36,33,4.3,57.0,549,14,244,0,False
+ORD001461,C0317,2026-04-27,18,Indore,Tier-2,Chinese,Basic,Card,Rain,9,348,2.1,25,57,3.0,56.0,52,2,323,1,False
+ORD003882,C1098,2026-03-03,15,Jaipur,Tier-2,Chinese,Gold,Card,Clear,3,269,6.1,48,50,4.2,57.0,464,15,245,0,False
+ORD003132,C0951,2026-06-06,10,Bengaluru,Metro,Desserts,Silver,UPI,Rain,2,522,2.0,33,40,4.2,26.0,623,10,322,0,False
+ORD001206,C1049,2026-05-10,18,Delhi,Metro,Biryani,Gold,Cash on Delivery,Clear,3,300,3.3,34,33,3.9,51.0,722,15,311,0,False
+ORD002943,C1192,2026-03-24,18,Lucknow,Tier-2,North Indian,Silver,Wallet,Clear,5,546,5.6,42,63,4.2,65.0,352,5,636,0,False
+ORD002541,C0948,2026-05-09,20,Bengaluru,Metro,Biryani,Silver,UPI,Rain,3,249,0.4,17,43,3.9,36.0,788,8,312,1,False
+ORD003701,C0184,2026-03-21,18,Delhi,Metro,Fast Food,Gold,UPI,Clear,3,296,3.8,37,45,3.7,61.0,829,16,322,0,False
+ORD000341,C0175,2026-01-11,19,Hyderabad,Metro,North Indian,Gold,UPI,Clear,5,378,7.8,52,57,3.7,35.0,936,16,285,0,False
+ORD001874,C1132,2026-05-31,20,Jaipur,Tier-2,Desserts,Gold,UPI,Clear,6,332,3.6,36,51,4.1,30.0,408,15,319,0,False
+ORD002751,C0671,2026-01-19,21,Bengaluru,Metro,North Indian,Silver,UPI,Clear,6,200,2.8,30,44,4.3,20.0,898,11,205,0,False
+ORD002027,C0456,2026-03-24,13,Chennai,Metro,Biryani,Silver,UPI,Clear,2,470,1.1,27,48,3.9,35.0,637,11,323,0,False
+ORD003183,C0615,2026-05-29,14,Jaipur,Tier-2,Biryani,Silver,UPI,Clear,7,139,3.7,41,60,4.4,41.0,497,11,276,0,False
+ORD002370,C0717,2026-03-23,21,Coimbatore,Tier-2,Desserts,Silver,Cash on Delivery,Clear,3,242,5.4,40,70,4.8,23.0,591,10,282,0,False
+ORD000165,C1038,2026-03-20,11,Hyderabad,Metro,South Indian,Gold,UPI,Clear,1,369,3.0,31,31,3.7,41.0,755,14,254,0,False
+ORD000414,C0060,2026-01-12,20,Mumbai,Metro,South Indian,Silver,UPI,Clear,3,844,5.0,42,58,4.1,41.0,660,5,762,0,True
+ORD003696,C0227,2026-03-07,11,Mumbai,Metro,South Indian,Silver,UPI,Clear,4,367,2.3,28,29,4.3,41.0,850,11,291,0,False
+ORD002804,C0415,2026-05-01,21,Mumbai,Metro,Desserts,Basic,UPI,Clear,3,1036,2.8,31,48,4.1,28.0,764,3,832,0,True
+ORD003369,C0563,2026-02-09,12,Chennai,Metro,Chinese,Gold,UPI,Clear,1,330,4.0,33,45,4.5,60.0,686,14,334,0,False
+ORD000395,C0921,2026-01-12,19,Bengaluru,Metro,North Indian,Gold,Card,Rain,2,207,7.3,50,70,3.6,57.0,459,15,282,0,False
+ORD000762,C0709,2026-03-20,18,Chennai,Metro,Desserts,Gold,Cash on Delivery,Rain,5,282,2.6,29,44,4.7,53.0,636,14,245,0,False
+ORD001084,C0845,2026-05-13,15,Delhi,Metro,Biryani,Silver,UPI,Clear,4,299,5.2,39,49,4.0,42.0,556,11,314,0,False
+ORD002874,C0688,2026-03-28,12,Indore,Tier-2,Chinese,Basic,Cash on Delivery,Clear,1,294,4.5,35,50,4.8,41.0,110,2,278,0,False
+ORD001863,C0288,2026-02-03,19,Mumbai,Metro,Biryani,Gold,UPI,Clear,4,325,3.3,31,45,4.3,61.0,797,12,344,0,False
+ORD000511,C0989,2026-04-20,19,Indore,Tier-2,Desserts,Gold,UPI,Clear,5,208,3.8,36,61,3.7,48.0,634,16,269,0,False
+ORD000497,C0998,2026-03-27,20,Bengaluru,Metro,Fast Food,Gold,UPI,Clear,4,256,3.0,32,59,4.4,51.0,811,14,291,0,False
+ORD001729,C0159,2026-02-14,19,Jaipur,Tier-2,Biryani,Silver,Card,Clear,4,309,4.8,43,57,5.0,41.0,498,8,351,0,False
+ORD001310,C0572,2026-03-24,22,Mumbai,Metro,South Indian,Gold,Card,Clear,5,262,1.4,26,45,3.9,27.0,528,17,268,0,False
+ORD003647,C0762,2026-02-11,15,Bengaluru,Metro,Chinese,Silver,Card,Clear,3,800,10.8,64,67,4.5,64.0,542,6,703,0,True
